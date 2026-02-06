@@ -1,0 +1,7 @@
+{
+  "name": "OmniTutor AI",
+  "description": "A comprehensive study companion that generates flashcards, notes, and question papers from text, images, and PDFs. Features AI-powered homework help and progress tracking.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
